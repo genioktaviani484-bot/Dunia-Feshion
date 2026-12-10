@@ -1,0 +1,334 @@
+/* Variabel Warna */
+:root {
+    --bg-body: #fbe4ec;
+    --bg-sand: #f4c2d4;
+    --bg-card-soft: #e8c5dc;
+    --pink-darkest: #7a2048;
+    --pink-dark: #a63d6b;
+    --pink-dark-medium: #c25583;
+    --pink-dark-primary: #d9719a;
+    --pink-accent: #e48fb1;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --white: #ffffff;
+	
+	--font-judul: "Playfair Display", Georgia, serif;
+    --font-isi: "Poppins", Arial, Helvetica, sans-serif;
+    --bayangan: 0 4px 14px rgba(31, 58, 37, 0.12);
+}
+
+/* Reset & Pengaturan Umum */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-judul);
+}
+
+/* Header */
+.site-header {
+    background: linear-gradient(rgba(122, 32, 72, 0.85), rgba(122, 32, 72, 0.85)),
+                url("img/gambar 2.jpg") center / cover no-repeat;
+	border-bottom: 5px solid var(--blue-primary);
+    color: var(--white);
+    text-align: center;
+	min-height: 85vh;
+    display: flex;
+     flex-direction: column;   
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.site-header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+	letter-spacing: 1px;
+	text-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+.site-header p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+/* Navigasi */
+.navbar {
+    background-color: var(--pink-dark);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.navbar a {
+    display: block;
+    color: var(--white);
+    text-decoration: none;
+    padding: 15px 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+	position: relative;
+}
+
+.navbar a:hover {
+    background-color: var(--pink-accent);
+}
+
+/* Konten Utama */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+/* Hero / Beranda */
+.hero {
+    background: linear-gradient(135deg, var(--bg-sand), var(--bg-body));
+    padding: 55px 35px;
+    text-align: center;
+    border-radius: 16px;
+    margin: 25px 0;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.hero h2 {
+    color: var(--pink-dark);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+/* Tombol */
+.tombol {
+    display: inline-block;
+    background-color: var(--pink-primary);
+    color: var(--white);
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition:all 0.3s ease;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.tombol:hover {
+    background-color: var(--pink-darkest);
+	transform: translateY(-3px);
+	box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* Galeri */
+.galeri {
+    text-align: center;
+    padding: 35px 0;
+}
+
+.galeri h2,
+.informasi h2 {
+    color: var(--pink-medium);
+    margin-bottom: 15px;
+	position: relative; padding-bottom: 10px;
+}
+
+.galeri > p {
+    margin-bottom: 25px;
+}
+
+.galeri-grid,
+.tiket-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.galeri-card {
+    background-color: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.galeri-card:hover {
+    transform: translateY(-8px);
+	box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25);
+}
+
+.galeri-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+	transition: transform 0.5s ease;
+}
+
+.galeri-card:hover img { transform: scale(1.08); 
+}
+
+.galeri-card figcaption {
+    padding: 14px;
+    font-weight: bold;
+    color: var(--white);
+	background-color: var(--pink-dark);
+}
+
+/* Bagian Informasi */
+.informasi {
+    background-color: var(--white);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 9px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.informasi ul {
+    padding-left: 25px;
+    margin: 12px 0;
+}
+
+.informasi li {
+    margin-bottom: 7px;
+}
+
+.informasi .tombol {
+    margin-top: 15px;
+}
+
+/* Tiket Masuk */
+.tiket-grid {
+    margin: 20px 0;
+}
+
+.tiket-card {
+    background-color: var(--bg-card-soft);
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 14px;
+    border-bottom: 4px solid var(--pink-primary);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tiket-card h3 {
+    color: var(--pink-dark);
+    margin-bottom: 10px;
+}
+
+.tiket-card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--pink-primary);
+}
+
+.tiket-card span {
+    font-size: 14px;
+}
+
+.catatan {
+    font-size: 14px;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+/* Kontak */
+.kontak {
+    background-color: var(--bg-sand);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 9px;
+}
+
+.kontak h2 {
+    color: var(--pink-dark);
+    margin-bottom: 12px;
+}
+
+.kontak a {
+    color: var(--pink-medium);
+    font-weight: bold;
+}
+
+.kontak a:hover {
+    color: var(--pink-accent);
+}
+
+/* Footer */
+footer {
+    background-color: var(--pink-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+	border-top: 4px solid var(--pink-primary);
+	box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Responsif Tablet & HP */
+@media screen and (max-width: 768px) {
+    .site-header h1 {
+        font-size: 27px;
+    }
+
+    .site-header p {
+        font-size: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar a {
+        padding: 10px;
+    }
+
+    .galeri-grid,
+    .tiket-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
